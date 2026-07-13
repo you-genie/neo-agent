@@ -1,0 +1,10 @@
+[project]
+name = "neo-agent"
+version = "0.1.0"
+description = "코딩 에이전트를 밑바닥부터 단계적으로 만들어보는 학습용 프로젝트"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "google-genai>=2.11.0",
+    "python-dotenv>=1.2.2",
+]
